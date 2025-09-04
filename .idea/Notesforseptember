@@ -1,0 +1,32 @@
+note the use of lists [ and dictionaries
+
+Your Task
+Create the Data Structure:
+
+Create a list named athletes.
+
+Inside this list, create at least four dictionaries, each representing an athlete.
+
+Each dictionary must have the following keys:
+
+name (string, e.g., "Jessica Ennis")
+
+sport (string, e.g., "Heptathlon")
+
+motivation (integer on a scale of 1-10)
+
+stress_level (integer on a scale of 1-10)
+
+Write the Loop and Logic:
+
+Write a for loop that iterates through your athletes list.
+
+Inside the loop, use an if/elif/else statement to assess each athlete's status:
+
+High-Risk Condition (if): If an athlete's stress_level is 8 or higher AND their motivation is 4 or lower, print a high-priority message flagging them for an urgent follow-up.
+
+Medium-Risk Condition (elif): If an athlete's stress_level is 8 or higher (regardless of motivation), print a medium-priority message recommending a check-in.
+
+All Other Cases (else): If neither of the above conditions is met, print a message indicating the athlete is in a good psychological state.
+
+Print a separator line (---) after each athlete's report.
